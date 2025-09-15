@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Navigation</title>
+
+    <style>
+        nav {
+            background-color: pink;
+            padding: 0;
+        }
+        .nav-link {
+            background-color: #F8FAB4; 
+            margin: 5px;
+            border-radius: 5px;
+            transition: 0.3s; 
+        }
+        /* Saat hover */
+        .nav-link:hover {
+            background-color: #F08787; 
+        }
+        /* Saat tombol sedang aktif */
+            .nav-link.active {
+            background-color: #F08787; 
+            color: white;
+        }
+        /* Saat tombol ditekan (klik tahan) */
+            .nav-link:active {
+            background-color: #FFC7A7; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav style="background-color: #F8FAB4;">
+        <div class="nav nav-tabs justify-content-center" id="nav-tab" role="tablist">
+            <a class="nav-link" href="home.html" target="content" role="tab">Home</a>
+            <a class="nav-link" href="MyStudy.html" target="content" role="tab">My Study</a>
+            <a class="nav-link" href="Gallery.html" target="content" role="tab">Gallery</a>
+        </div>
+    </nav>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
